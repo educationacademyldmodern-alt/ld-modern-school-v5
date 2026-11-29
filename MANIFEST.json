@@ -1,0 +1,16 @@
+{
+  "version": "V583 staging",
+  "base": "V582 changed files (cumulative overlay on V581)",
+  "before": {
+    "index.html": "96ea8f87718a9356979949230e04d5808742fc8ab5278d58884b99334cca8caf",
+    "ldm-marksheet-bulk-v582.js": "637033145d622b039dcfc419de089479ac0386b255982ae35317d6859f1b6de1",
+    "ldm-marksheet-bulk-v582.css": "74160b2bbf7325ba5bff856d2f89c92368067329d34de03cb4d191a6e54e6290"
+  },
+  "after": {
+    "index.html": "c655c0a02a5d461ca99ed36d6b62f9e1110f059701b5fff7db61e367523d3ce0",
+    "ldm-marksheet-bulk-v582.js": "a1b7ac07b3b3eaf19781385d0d16befb4a9b1e1126472f57e169c98430e61192",
+    "ldm-marksheet-bulk-v582.css": "5b7d41cbf551c731ffd9fee59641813654f91a8aa7e0e634361787d503503c07"
+  },
+  "sql": "ERP_V583_PRINT_HISTORY_SQL.sql",
+  "qa": "Node syntax and mocked Chromium integration pass; live DB, actual viewer/browser print, RLS and full load pending"
+}

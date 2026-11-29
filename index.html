@@ -3058,6 +3058,7 @@ async function previewResultStudentMarksheet(studentId){
 async function marksheetCenter(){
  if(!v14Admin())return toast('यह विकल्प आपके वर्तमान account role के लिए उपलब्ध नहीं है। Admin से आवश्यक permission/assignment जाँचें।');head('Smart Marksheet Center','Draft • Six requested formats • PDF / Print');
  $('erpContent').innerHTML=`<div class="panel"><div class="v14Search"><input id="mkSearch" placeholder="Student Name / Roll Number"><input id="mkExam" placeholder="Exam Name"><select id="mkTemplate" >${Object.entries(window.LDM_MARKSHEET.formats).map(([key,label])=>`<option value="${key}" ${getDocFormat('marksheet')===key?'selected':''}>${esc(label)}</option>`).join('')}</select><button class="v14Action primary" onclick="findMarkStudent()">Search Student</button></div><div class="v14Tabs"><select id="mkClass">${v14ClassOptions()}</select><button class="v14Action" onclick="generateClassMarksheets()">Generate All Class Marksheets</button><button class="v14Action" onclick="manageExamSubjects()">Add / Edit Subjects</button><button class="v14Action" onclick="exportReportCardExcel()">Excel Export</button><button class="v14Action" onclick="excelCenter()">Excel Import</button></div><div id="mkWork"></div></div>`;
+ window.LDM_MARKSHEET_BULK582?.mount();
 }
 async function findMarkStudent(){
  const input=$('mkSearch'),host=$('mkWork');if(!input||!host)return;const z=input.value.trim(),who=profile?.id,ticket=window.__mk525Search=(window.__mk525Search||0)+1;window.__m346StudentLoad=(window.__m346StudentLoad||0)+1;
@@ -19492,5 +19493,7 @@ body:has(#erpContent .ldmRootAdminDash) #erp .erpTop>div{flex:1 1 200px;min-widt
 <link rel="stylesheet" href="ldm-work574.css?v=581">
 <script defer src="ldm-work574-catalog.js?v=574"></script>
 <script defer src="ldm-work574.js?v=581"></script>
+<link rel="stylesheet" href="ldm-marksheet-bulk-v582.css?v=583">
+<script src="ldm-marksheet-bulk-v582.js?v=583"></script>
 </body>
 </html>
