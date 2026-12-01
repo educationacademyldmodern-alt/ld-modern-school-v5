@@ -19623,6 +19623,26 @@ body:has(#erpContent .ldmRootAdminDash) #erp .erpTop>div{flex:1 1 200px;min-widt
 <script defer src="ldm-work574-catalog.js?v=574"></script>
 <script defer src="ldm-work574.js?v=581"></script>
 <link rel="stylesheet" href="ldm-marksheet-bulk-v582.css?v=584">
-<script src="ldm-marksheet-bulk-v582.js?v=591"></script>
+<style id="ldm-v592-topper-ui">
+@media screen {
+#mk582 {scroll-margin-top:230px;min-width:0;overflow-wrap:anywhere}
+#mk582 [hidden]{display:none!important}
+#mk582 .mk592Exam:not([hidden]){display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px;margin:8px 0;background:#e7f3ff;color:#123965;border:1px solid #9cc7ed;border-radius:10px}
+#mk582 [data-k="ranks"]:not([hidden]){display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;align-items:center}
+#mk582 [data-k="ranks"]>span{grid-column:1/-1;font-weight:700}
+#mk582 [data-k="ranks"]>label{display:flex!important;flex-direction:row!important;align-items:center;justify-content:center;gap:5px;min-width:0;width:auto!important;padding:9px 4px!important;margin:0!important;border:1px solid #a2bfe0;border-radius:9px;color:#15385d;background:#f0f7ff;font-weight:700}
+#mk582 [data-k="ranks"] input{width:18px!important;min-width:18px!important;height:18px!important;margin:0!important;flex:none;accent-color:#1257a5}
+#mk582 [data-k="load"],#mk582 [data-k="preview"],#mk582 [data-k="print"],#mk582 [data-k="editExam"]{min-height:42px;border:1px solid #78b7ed;border-radius:9px;background:linear-gradient(160deg,#197bce,#0b438d);color:white;font-weight:750;padding:8px 12px;box-shadow:0 2px 0 #103d77}
+#mk582 button:disabled{cursor:not-allowed}
+#mk582 :is([data-k="load"],[data-k="preview"],[data-k="print"]):disabled{opacity:.5;box-shadow:none}
+#mk582 [data-k="status"]{padding:10px;border-left:4px solid #2478bf;background:#edf6ff;color:#143b63;font-weight:650;border-radius:5px;min-height:38px}
+#mk582 .mk582TopList{display:grid;gap:7px;margin:8px 0 14px;min-width:0}
+#mk582 .mk582TopList>strong{color:#123965;background:#e7f3ff;padding:9px;border-radius:8px}
+#mk582 .mk582TopList>button{width:100%;max-width:100%;text-align:left;white-space:normal;overflow-wrap:anywhere;padding:10px;border:1px solid #a0bedb;border-radius:9px;background:#f5faff;color:#15385d;font-weight:650;line-height:1.4}
+#mk582 .mk582TopList>p{margin:0;padding:9px;border:1px solid #d6af6d;border-radius:8px;background:#fff6e4;color:#694412}
+@media(max-width:700px){#erp:has(#mk582) main {scroll-padding-top:230px}#erp:has(#mk582) #mkExam{scroll-margin-top:230px}#mk582 .mk582Controls>button[data-k="load"]{width:100%}}
+}
+</style>
+<script src="ldm-marksheet-bulk-v582.js?v=593"></script>
 </body>
 </html>
