@@ -19633,6 +19633,14 @@ body:has(#erpContent .ldmRootAdminDash) #erp .erpTop>div{flex:1 1 200px;min-widt
 #mk582 [data-k="ranks"]>label{display:flex!important;flex-direction:row!important;align-items:center;justify-content:center;gap:5px;min-width:0;width:auto!important;padding:9px 4px!important;margin:0!important;border:1px solid #a2bfe0;border-radius:9px;color:#15385d;background:#f0f7ff;font-weight:700}
 #mk582 [data-k="ranks"] input{width:18px!important;min-width:18px!important;height:18px!important;margin:0!important;flex:none;accent-color:#1257a5}
 #mk582 [data-k="load"],#mk582 [data-k="preview"],#mk582 [data-k="print"],#mk582 [data-k="editExam"]{min-height:42px;border:1px solid #78b7ed;border-radius:9px;background:linear-gradient(160deg,#197bce,#0b438d);color:white;font-weight:750;padding:8px 12px;box-shadow:0 2px 0 #103d77}
+#mk582 .mk582Controls{display:flex;flex-wrap:wrap;align-items:center;gap:8px;min-width:0;max-width:100%}
+#mk582 .mk582Controls>*{min-width:0;max-width:100%;box-sizing:border-box}
+#mk582 .mk582Controls label select{max-width:100%}
+#mk582 :is(button,select,input){max-width:100%;box-sizing:border-box}
+#mk582 button{white-space:normal;overflow-wrap:anywhere;min-height:40px}
+#mk582 .mk583Row{display:flex;flex-wrap:wrap;min-width:0;gap:8px}
+#mk582 .mk583Row>div{min-width:0;overflow-wrap:anywhere;flex:1 1 180px}
+#mk582 button:focus-visible,#mk582 summary:focus-visible{outline:2px solid #1257a5;outline-offset:2px}
 #mk582 button:disabled{cursor:not-allowed}
 #mk582 :is([data-k="load"],[data-k="preview"],[data-k="print"]):disabled{opacity:.5;box-shadow:none}
 #mk582 [data-k="status"]{padding:10px;border-left:4px solid #2478bf;background:#edf6ff;color:#143b63;font-weight:650;border-radius:5px;min-height:38px}
@@ -19643,6 +19651,6 @@ body:has(#erpContent .ldmRootAdminDash) #erp .erpTop>div{flex:1 1 200px;min-widt
 @media(max-width:700px){#erp:has(#mk582) main {scroll-padding-top:230px}#erp:has(#mk582) #mkExam{scroll-margin-top:230px}#mk582 .mk582Controls>button[data-k="load"]{width:100%}}
 }
 </style>
-<script src="ldm-marksheet-bulk-v582.js?v=594"></script>
+<script src="ldm-marksheet-bulk-v582.js?v=596"></script>
 </body>
 </html>
